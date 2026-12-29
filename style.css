@@ -1,0 +1,94 @@
+.st{
+    display:flex;
+  gap:2vw;
+      justify-content: center;
+      padding-top:10px;
+      margin: 1%;
+  
+      
+}
+.nd{
+    display:flex;
+   
+     align-items: center;
+      gap:2vw;
+      justify-content: center;
+        margin: 1%;
+}
+.rd{
+     align-items: center;
+    display:flex;
+     gap:2vw;
+     justify-content: center;
+       margin: 1%;
+}
+.th{
+    display:flex;
+     align-items: center;
+      gap:2vw;
+      justify-content: center;
+   margin: 1%;
+ 
+      
+}
+.main{
+    margin-top: 10vh;
+    gap:2px;
+    align-items: center;
+    justify-content: space-between;
+}
+button{
+   border-radius: 50%;
+    width:12vw;
+    height:12vh;
+   
+    font-size:5vh;
+ 
+}
+.zero{
+      display:flex;
+     align-items: center;
+      gap:2vw;
+      justify-content: center;
+   margin: 1%;
+
+}
+.result{
+      display:flex;
+     align-items: center;
+      gap:2vw;
+      justify-content: center;
+   margin: 1%;
+}
+.result{
+    display:flex;
+    align-items: center;
+    justify-content: center ;
+    border-color:black;
+    border-style:groove;
+    width:45vw;
+    height:7vh;
+   font-size: calc(1rem + 0.7vh + 1vw);
+}
+output{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+Body{
+    background-color: rgb(8, 0, 0);
+    color:white;
+}
+button{
+    background-color: rgb(46, 46, 46);
+    color:white;
+}
+#mul{
+    background-color: orange;
+}
+#btnmi{ background-color: orange;}
+#btnpl{ background-color: orange;
+}
+#d{
+     background-color: orange;
+}
